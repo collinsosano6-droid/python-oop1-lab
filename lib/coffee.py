@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-
 class Coffee:
     """Models a coffee sold by the bookstore."""
 
@@ -23,5 +21,5 @@ class Coffee:
 
     def tip(self):
         """Leave a tip, which raises the price by 1."""
-        print("This coffee is great, here's a tip!")
+        print("This coffee is great, here’s a tip!")
         self.price += 1
